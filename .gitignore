@@ -1,5 +1,8 @@
 .DS_Store
 node_modules/
-.env
-.env.*
-*.log
+
+# 스킬을 이 레포에서 시험할 때 생기는 작업 폴더
+/_deck_request/
+
+# 스킬을 만들기 위한 설계 문서(공개하지 않음)
+/docs/

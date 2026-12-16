@@ -24,7 +24,19 @@ Claude Code에서 이렇게 요청합니다.
 2. 제목만으로 이야기가 이어지는 구성안을 보여 줍니다. 여기서 확인해 주세요.
 3. 장마다 화면과 말할 내용을 적은 스토리보드를 씁니다.
 
-결과 예시: [초보자도 읽기 쉬운 SWR](examples/swr/storyboard.md)
+### 작업 폴더
+
+스킬을 부른 폴더에 `_deck_request/`가 생기고, 덱마다 의뢰서와 중간 결과가 파일로 남습니다.
+
+```text
+_deck_request/swr/
+├── 00_input/brief.md    의뢰서. 직접 채워도 되고 대화로 답해도 됩니다
+├── 01_research/         조사 노트와 출처
+├── 02_design/           구성안과 스토리보드
+└── 03_review/           검수 결과
+```
+
+다음에 다시 부르면 남은 파일을 보고 멈춘 곳부터 이어 갑니다.
 
 ## 두 가지 타입
 
@@ -39,4 +51,4 @@ Claude Code에서 이렇게 요청합니다.
 
 ## 참고
 
-[revfactory/harness-deck](https://github.com/revfactory/harness-deck)을 보고 시작했습니다. 코드와 그림은 가져오지 않고 구성 원칙을 참고했습니다. 분석과 설계 배경은 [설계 노트](docs/design-notes.md)에 있습니다.
+[revfactory/harness-deck](https://github.com/revfactory/harness-deck)을 보고 시작했습니다. 코드와 그림은 가져오지 않고 구성 원칙을 참고했습니다.
