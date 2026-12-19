@@ -6,3 +6,6 @@ node_modules/
 
 # 스킬을 만들기 위한 설계 문서(공개하지 않음)
 /docs/
+
+# last30days를 실행할 때 생기는 파일
+__pycache__/
